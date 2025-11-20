@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order - Tasty Bites Restaurant</title>
+</head>
+<body style="background-color: #fff3e6; font-family: Arial; text-align: center;">
+
+    <h1 style="color: #27ae60;">🛒 Place Your Order</h1>
+    <hr>
+
+    <form onsubmit="alert('🎉 Thank you! Your order has been placed successfully Arrived in the 10 min'); return false;" 
+          style="display: inline-block; text-align: left;">
+
+        <label><b>👤 Your Name:</b></label><br>
+        <input type="text" required style="width: 250px; padding: 5px;"><br><br>
+
+        <label><b>🍽 Select Item:</b></label><br>
+        <select style="width: 260px; padding: 5px;">
+            <option>🍟 French Fries - ₹80</option>
+            <option>🥙 Veg Sandwich - ₹90</option>
+            <option>🍲 Tomato Soup - ₹70</option>
+            <option>🍕 Cheese Pizza - ₹180</option>
+            <option>🍜 Veg Noodles - ₹150</option>
+            <option>🍗 Chicken Biryani - ₹120</option>
+            <option>🍨 Ice Cream - ₹80</option>
+            <option>🧁 Chocolate Cupcake - ₹60</option>
+            <option>🍮 Caramel Custard - ₹90</option>
+            <option>🥤 Cold Coffee - ₹70</option>
+            <option>🍋 Lemon Juice - ₹40</option>
+            <option>🍸 Mocktail - ₹110</option>
+        </select><br><br>
+
+        <label><b>🔢 Quantity:</b></label><br>
+        <input type="number" value="1" min="1" style="width: 80px; padding: 5px;"><br><br>
+
+        <label><b>📍 Delivery Address:</b></label><br>
+        <textarea rows="3" cols="32" required style="padding: 5px;"></textarea><br><br>
+
+        <button type="submit" style="background-color: #27ae60; color: white; padding: 10px 20px; border: none; cursor: pointer;">
+            🛒 Place Order
+        </button>
+    </form>
+
+    <br><br>
+    <a href="index.html">⬅️ Back to Home</a>
+
+</body>
+</html>
